@@ -1,4 +1,4 @@
-# Dragonforge v0.6 — Frontier Combat Slice
+# Dragonforge v0.7 — Frontier Combat Slice
 
 This is a new browser-playable systems slice in the dedicated DRAGONFORGE repository. It does not overwrite or claim to replace the earlier v0.5 artifact.
 
@@ -12,12 +12,15 @@ Serve this folder from a local/static web server and open `index.html`. The page
 - Touch movement pad and on-screen action buttons.
 - Three Gloomling enemies with chase behavior and close-range damage.
 - Melee attack and area skill with cooldown.
+- Guard stance that reduces incoming enemy damage.
+- Directional dodge with a short invulnerability window.
+- Three-use healing potion that restores health.
 - XP, level-up, health and a small frontier objective.
 - Local browser save/restore using localStorage.
 
 ## Controls
-- Desktop: WASD move, drag mouse to look, Space/click attack, Q skill, V camera, E interact, P save.
-- Touch: left movement pad; right-side Attack, Skill, Camera and Save buttons.
+- Desktop: WASD move, drag mouse to look, Space/click attack, Q skill, F guard toggle, Shift dodge, H potion, V camera, E interact, P save.
+- Touch: left movement pad; right-side Attack, Skill, Camera, Save, Block, Dodge and Potion buttons.
 - The first menu has an Enter Eldoria button.
 
 ## Known limitations
