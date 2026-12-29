@@ -12,7 +12,7 @@
 
 ## Controls
 - WASD move; mouse drag look; Space/click attack; J jump; Q class skill; F guard; Shift dodge; H potion; I inventory; V camera; E gather or speak; P save.
-- Touch: movement pad and action buttons; tap interact where available through the on-screen action control.
+- Touch: movement pad and action buttons; tap GATHER to harvest nearby nodes or speak with Elder Mara.
 
 ## Limits
 - Resource nodes are fixed prototype placements; respawning, gathering animations, tools, carrying capacity, storage and resource production are not yet implemented.
